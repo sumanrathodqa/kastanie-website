@@ -1,16 +1,71 @@
-KASTANIE WIEN — INDOOR & SEASONAL HOMEPAGE (2026-11-21)
+KASTANIE DIGITAL — RELEASE 1 — REVIEW BUILD
+20 December 2026
 
-Start with index.html for German or en.html for English. This package retains the prior approved logo,
-photographs, compact hero framing, styling, JavaScript, contact dialog, Zoho embeds and legal pages.
+OPEN THE SITE
+Unzip the package, keep its folders intact, then open index.html (German)
+or en.html (English) in your browser. The language switch leads to the
+equivalent page, not just the homepage.
 
-Messaging changes:
-- Houseplants, a greener cosier home, winter plant care take priority in the opening copy
-- Both hero headlines remain exactly as previously approved
-- A small photo label is complementary rather than repeating the main heading
-- The four services are displayed: green home, repotting, winter balcony protection, spring balcony planning
-- House visits remain clearly future, paid, and not currently bookable
-- Free first plant photo assessment remains available
-- On-page waiting-list copy updated; Zoho forms were NOT edited and should be checked for fit
+WHAT HAS CHANGED
+- Digital-first, warm welcome focused on bringing greenery home.
+- Original Kastanie mark and favicon are unchanged, as is the domain (CNAME).
+- Original tagline retained; real peace-lily photo from the previous website.
+- Five plant profiles (snake plant, ZZ plant, pothos, jade, lucky bamboo)
+  with German and English content, seven of the newly supplied photographs.
+- Shared searchable/filterable library, light, soil/watering and pet filters.
+- Practical light and care guidance and the existing free photo-assessment
+  email welcome; no old home-visit waitlist, no Zoho embedded form.
+- All new pages are generated static HTML with canonical/alternate links.
+- No AI API, third-party scripts, external fonts, account or backend required.
 
-Deployment: backup current site, deploy all files maintaining folders, hard refresh after upload.
-Do not claim bookings or nursery arrangements are live until confirmed. Test external forms.
+ONE DATA SOURCE, TWO LANGUAGES
+content/site.json — shared keys for both languages (English and German).
+content/plants.json — each plant has one ID, Latin name, light/water/pet
+data, photos and research links; text is maintained under en and de.
+img/plants — optimised WebP versions of the selected real photographs.
+tools/build.py — rebuilds all 14 digital pages:
+    python tools/build.py
+Python 3 standard library only. Generated HTML is already included; no
+need to run the builder to preview or deploy this package.
+
+To add a new plant, add a record to plants.json (with reviewed identity,
+care sources, original photo/credit link, optimised local image and both
+languages) and rebuild. The library and individual pages update together.
+Homepage currently features the first four records. Shared styling and
+filter behaviour live in assets/digital.css and assets/digital.js.
+
+CHECKS
+    python tools/check.py
+    node tools/test-filters.cjs
+Passed: local HTML links, fragment targets, unique IDs, heading counts,
+catalog counts; JS filter unit tests for name, light, watering, pet flag,
+combined conditions, resetting and zero-results.
+The local Chromium executable was unavailable; live browser rendering,
+mobile layout and real clipboard behaviour have NOT been verified.
+
+BEFORE REPLACING THE LIVE WEBSITE
+This is a review build, not a deployment. Older baseline was the saved
+Kastanie-Website-Indoor-Seasonal.zip dated 21 November 2026. Compare against
+the currently deployed source in case there have been later changes.
+1. Review the German and English wording and verify the site on a phone
+   and desktop by opening the generated pages, including filters, image
+   framing, language switches and the email link/copy button.
+2. Confirm identity and publication rights of every photo, including the
+   existing peace-lily hero. Photographer details are carried forward from
+   uploaded filenames; each new plant photo has its original source link.
+   No individual photo license or cultivar is guaranteed by this review.
+   Four less certain photos were deliberately held back: see content/photo-review.txt.
+3. All five initial plants are potentially harmful if cats or dogs chew
+   them. Pet-friendly filter correctly produces no results for now. Add
+   verified non-toxic species before advertising a pet-friendly collection.
+4. Existing legal notice and privacy pages retained from the old source.
+   Some descriptions of the former nursery-intermediation model and Zoho
+   forms may no longer fit. Have the current registration, business activity,
+   privacy terms, contact service and applicable notice reviewed before launch.
+   No registration or legal terms were invented or replaced in this build.
+5. Nothing has been published, no registration/payment functionality has
+   been added and no API costs have been incurred. Plant matching questionnaire,
+   automated light measurement, photo recognition, room visualisation and
+   personal care accounts are future features, not implied to be available.
+6. Back up the current website. Once approved, deploy the contents of this
+   folder at the site root with the existing hosting workflow.

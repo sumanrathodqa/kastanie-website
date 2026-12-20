@@ -1,0 +1,254 @@
+[
+  {
+    "id": "snake-plant",
+    "botanical": "Dracaena trifasciata",
+    "synonyms": [
+      "Sansevieria trifasciata"
+    ],
+    "light": [
+      "low",
+      "indirect",
+      "sunny"
+    ],
+    "water": "dry",
+    "petSafe": false,
+    "images": [
+      {
+        "file": "snake-plant.webp",
+        "original": "pexels-nadiye-odabasi-3668408-10467813.jpg",
+        "credit": "Nadiye Odabaşı / Pexels",
+        "url": "https://www.pexels.com/photo/10467813/",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "file": "snake-plant-compact.webp",
+        "original": "pexels-anna-nekrashevich-8989425.jpg",
+        "credit": "Anna Nekrashevich / Pexels",
+        "url": "https://www.pexels.com/photo/8989425/",
+        "width": 1200,
+        "height": 757
+      }
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant"
+    ],
+    "en": {
+      "name": "Snake plant",
+      "alt": "Tall snake plant beside a bright window",
+      "alt2": "Compact snake plant on a desk",
+      "intro": "Architectural leaves and a forgiving nature make this a lovely first plant.",
+      "light": "Best with good light, but tolerates dimmer places with daylight. Acclimatise gradually to direct sun.",
+      "watering": "Wait until the potting mix has dried before watering. Let the excess drain away.",
+      "placement": "A floor pot near a window, or a smaller variety on a desk.",
+      "season": "Check the soil less frequently during periods of slow growth in winter.",
+      "warning": "Soft leaves or soggy soil can be a sign of too much water."
+    },
+    "de": {
+      "name": "Bogenhanf",
+      "alt": "Hoher Bogenhanf neben einem hellen Fenster",
+      "alt2": "Kompakter Bogenhanf auf einem Schreibtisch",
+      "intro": "Seine aufrechten Blätter und seine genügsame Art machen ihn zu einer wunderbaren ersten Zimmerpflanze.",
+      "light": "Wächst bei gutem Licht am besten, verträgt aber auch lichtärmere Plätze mit Tageslicht. Langsam an direkte Sonne gewöhnen.",
+      "watering": "Erst gießen, wenn die Erde getrocknet ist. Überschüssiges Wasser gut ablaufen lassen.",
+      "placement": "Im Topf in Fensternähe oder als kleinere Sorte auf dem Schreibtisch.",
+      "season": "Bei langsamem Wachstum im Winter seltener kontrollieren und entsprechend weniger gießen.",
+      "warning": "Weiche Blätter oder dauerhaft nasse Erde können auf zu viel Wasser hinweisen."
+    }
+  },
+  {
+    "id": "zz-plant",
+    "botanical": "Zamioculcas zamiifolia",
+    "synonyms": [],
+    "light": [
+      "low",
+      "indirect"
+    ],
+    "water": "dry",
+    "petSafe": false,
+    "images": [
+      {
+        "file": "zz-plant.webp",
+        "original": "pexels-kseniachernaya-3952024.jpg",
+        "credit": "Ksenia Chernaya / Pexels",
+        "url": "https://www.pexels.com/photo/3952024/",
+        "width": 801,
+        "height": 1200
+      }
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+    ],
+    "en": {
+      "name": "ZZ plant",
+      "alt": "ZZ plant in a white pot in a cosy room",
+      "intro": "Glossy green leaves, slow growth and a relaxed watering routine.",
+      "light": "Bright, indirect light is ideal. It also tolerates lower light, but not a windowless room without suitable artificial lighting.",
+      "watering": "Allow the mix to dry completely. Its underground rhizomes store water, so do not leave it in a wet pot.",
+      "placement": "A corner with daylight, away from harsh direct sun.",
+      "season": "Water less often when growth slows; check the soil rather than following a calendar.",
+      "warning": "Yellowing leaves and persistently wet soil may indicate overwatering."
+    },
+    "de": {
+      "name": "Glücksfeder",
+      "alt": "Glücksfeder im weißen Topf in einem gemütlichen Zimmer",
+      "intro": "Glänzend grüne Blätter, langsames Wachstum und wenig Aufwand beim Gießen.",
+      "light": "Helles, indirektes Licht ist ideal. Auch lichtärmere Standorte sind möglich – ein fensterloser Raum braucht jedoch geeignete Pflanzenbeleuchtung.",
+      "watering": "Erde vollständig trocknen lassen. Die Rhizome speichern Wasser; Staunässe vermeiden.",
+      "placement": "Eine Ecke mit Tageslicht, ohne pralle direkte Sonne.",
+      "season": "Bei langsamem Wachstum weniger gießen und die Erde prüfen, statt einem fixen Kalender zu folgen.",
+      "warning": "Gelbe Blätter und dauerhaft nasse Erde können auf zu viel Wasser hindeuten."
+    }
+  },
+  {
+    "id": "pothos",
+    "botanical": "Epipremnum aureum",
+    "synonyms": [
+      "Devil's ivy",
+      "Golden pothos"
+    ],
+    "light": [
+      "low",
+      "indirect"
+    ],
+    "water": "check",
+    "petSafe": false,
+    "images": [
+      {
+        "file": "pothos.webp",
+        "original": "pexels-ja-kubislav-374578277-14534662.jpg",
+        "credit": "Ja Kubislav / Pexels",
+        "url": "https://www.pexels.com/photo/14534662/",
+        "width": 800,
+        "height": 1200
+      }
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+    ],
+    "en": {
+      "name": "Pothos",
+      "alt": "Trailing pothos near a window",
+      "intro": "Let its trailing leaves soften a shelf, or guide the stems up a support.",
+      "light": "Prefers bright indirect light and tolerates lower light. Variegated leaves may become greener in a dim spot.",
+      "watering": "Check the potting mix; let it dry between waterings and avoid standing water.",
+      "placement": "On a shelf or in a hanging pot where stems have room to grow.",
+      "season": "Water and fertilise less when growth slows in winter.",
+      "warning": "Dark leaf edges and wet soil can indicate watering problems."
+    },
+    "de": {
+      "name": "Efeutute",
+      "alt": "Herabhängende Efeutute in Fensternähe",
+      "intro": "Ihre Ranken bringen Leben ins Regal oder wachsen an einer Kletterhilfe nach oben.",
+      "light": "Bevorzugt helles, indirektes Licht und verträgt weniger Licht. An dunkleren Plätzen kann die Blattzeichnung schwächer werden.",
+      "watering": "Erde prüfen und zwischen den Wassergaben trocknen lassen. Staunässe vermeiden.",
+      "placement": "Im Regal oder in einer Ampel mit Platz für die Ranken.",
+      "season": "Bei langsamem Wachstum im Winter weniger gießen und düngen.",
+      "warning": "Dunkle Blattränder und nasse Erde können auf Gießprobleme hinweisen."
+    }
+  },
+  {
+    "id": "jade-plant",
+    "botanical": "Crassula ovata",
+    "synonyms": [
+      "Money tree",
+      "Pfennigbaum"
+    ],
+    "light": [
+      "sunny",
+      "indirect"
+    ],
+    "water": "dry",
+    "petSafe": false,
+    "images": [
+      {
+        "file": "jade-plant.webp",
+        "original": "pexels-ameliacui-8507297.jpg",
+        "credit": "Amelia Cui / Pexels",
+        "url": "https://www.pexels.com/photo/8507297/",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "jade-plant-mature.webp",
+        "original": "pexels-nadiye-odabasi-3668408-23526801.jpg",
+        "credit": "Nadiye Odabaşı / Pexels",
+        "url": "https://www.pexels.com/photo/23526801/",
+        "width": 857,
+        "height": 1200
+      }
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/crassula-ovata/",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+    ],
+    "en": {
+      "name": "Jade plant",
+      "alt": "Jade plant in a small white planter",
+      "alt2": "Mature jade plants in pots",
+      "intro": "Thick, rounded leaves and a miniature-tree shape that develops over time.",
+      "light": "Choose a very bright or sunny position. Introduce strong direct sunshine gradually.",
+      "watering": "Water sparingly once the mix is dry. Use a freely draining pot and soil.",
+      "placement": "A bright windowsill or a sunny spot close to the window.",
+      "season": "Reduce watering when light and growth decline in winter.",
+      "warning": "Leaf drop or soft stems can be caused by overwatering; check the potting mix before adding water."
+    },
+    "de": {
+      "name": "Geldbaum",
+      "alt": "Geldbaum in einem kleinen weißen Pflanzgefäß",
+      "alt2": "Ältere Geldbäume in Töpfen",
+      "intro": "Fleischige, runde Blätter und eine kleine Baumform, die mit der Zeit entsteht.",
+      "light": "Ein sehr heller oder sonniger Standort ist ideal. Langsam an starke direkte Sonne gewöhnen.",
+      "watering": "Sparsam gießen, sobald die Erde trocken ist. Einen Topf mit Abfluss und durchlässige Erde verwenden.",
+      "placement": "Ein helles Fensterbrett oder ein sonniger Platz in Fensternähe.",
+      "season": "Bei weniger Licht und Wachstum im Winter seltener gießen.",
+      "warning": "Blattverlust oder weiche Triebe können durch zu viel Wasser entstehen. Vor dem Gießen die Erde prüfen."
+    }
+  },
+  {
+    "id": "lucky-bamboo",
+    "botanical": "Dracaena sanderiana",
+    "synonyms": [
+      "Glücksbambus"
+    ],
+    "light": [
+      "indirect"
+    ],
+    "water": "regular",
+    "petSafe": false,
+    "images": [
+      {
+        "file": "lucky-bamboo.webp",
+        "original": "jean-da-silva-Dd9qjIpqtzg-unsplash.jpg",
+        "credit": "Jean da Silva / Unsplash",
+        "url": "https://unsplash.com/photos/Dd9qjIpqtzg",
+        "width": 900,
+        "height": 1200
+      }
+    ],
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/"
+    ],
+    "en": {
+      "name": "Lucky bamboo",
+      "alt": "Lucky bamboo stems growing in a clear vase",
+      "intro": "Simple green stems for a small space, grown in soil or water.",
+      "light": "Choose bright, indirect light and protect from strong midday sun.",
+      "watering": "In soil, keep the mix lightly moist. In water, keep the roots submerged in chlorine-free water and refresh it weekly.",
+      "placement": "A bright shelf or table where the container is stable.",
+      "season": "Keep away from cold draughts and watch for brown tips in dry air.",
+      "warning": "Yellowing stems or unpleasant-smelling water need attention; keep the vessel clean."
+    },
+    "de": {
+      "name": "Glücksbambus",
+      "alt": "Glücksbambus in einer durchsichtigen Vase",
+      "intro": "Schlichte grüne Triebe für kleine Plätze – in Erde oder Wasser kultivierbar.",
+      "light": "Helles, indirektes Licht ist ideal; vor praller Mittagssonne schützen.",
+      "watering": "In Erde leicht feucht halten. Bei Wasserkultur die Wurzeln mit chlorfreiem Wasser bedecken und das Wasser wöchentlich wechseln.",
+      "placement": "Ein helles Regal oder ein Tisch mit sicherem Stand für das Gefäß.",
+      "season": "Vor kalter Zugluft schützen und bei trockener Raumluft auf braune Spitzen achten.",
+      "warning": "Gelbe Triebe oder unangenehm riechendes Wasser sind Warnzeichen. Das Gefäß sauber halten."
+    }
+  }
+]

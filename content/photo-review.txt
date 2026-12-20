@@ -1,0 +1,24 @@
+PHOTO REVIEW — 20 December 2026
+User-supplied 11-image ZIP: drive-download-20261220T093636Z-1-001.zip.
+Seven photographs are provisionally identified and used in five plant
+records. Species-level identification and individual license verification
+are required before publication. Source records and names are in plants.json.
+
+Used:
+- 10467813: snake plant (tall form)
+- 8989425: likely compact/bird's-nest snake plant
+- 3952024: ZZ plant
+- 14534662: likely pothos
+- 8507297: likely jade plant
+- 23526801: likely jade plant (mature)
+- Dd9qjIpqtzg: lucky bamboo
+
+Held back until confirmed (the original ZIP retains these photographs):
+- pexels-alexeydemidov-32617021.jpg: possible Aglaonema/other aroid
+- pexels-elgolovchenko-8025699.jpg: possible Aglaonema
+- pexels-george-milton-7034602.jpg: likely a trailing aroid, exact identity uncertain
+- pexels-rahimegul-27565256.jpg: species uncertain
+
+Care data was researched using NC State Extension and ASPCA where relevant.
+Each published care profile links to its sources. Care summaries are original
+English and German wording. The project makes no medical air-purification claims.
