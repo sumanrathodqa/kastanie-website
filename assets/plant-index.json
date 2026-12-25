@@ -1,0 +1,1774 @@
+{
+  "schemaVersion": "1.2",
+  "packageVersion": "1.2.0",
+  "preview": false,
+  "publicProjectionVersion": 1,
+  "plants": [
+    {
+      "id": "dracaena-trifasciata",
+      "botanical": "Dracaena trifasciata",
+      "names": {
+        "en": "Snake plant",
+        "de": "Bogenhanf"
+      },
+      "synonyms": [
+        "Sansevieria trifasciata"
+      ],
+      "light": [
+        "low",
+        "indirect",
+        "sunny"
+      ],
+      "water": "dry",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "not-safe",
+        "dogs": "not-safe"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-snake-plant",
+              "plantTaxonAsListed": "Sansevieria trifasciata",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "taxonomySourceIds": [
+                "kew-sansevieria"
+              ],
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-snake-plant",
+              "plantTaxonAsListed": "Sansevieria trifasciata",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "taxonomySourceIds": [
+                "kew-sansevieria"
+              ],
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/dracaena-trifasciata/photo-01.webp",
+          "alt": {
+            "en": "Snake plant next to smaller cacti",
+            "de": "Bogenhanf neben kleineren Kakteen"
+          },
+          "width": 800,
+          "height": 1200,
+          "credit": "Nadiye Odabaşı",
+          "url": "https://www.pexels.com/photo/potted-plants-at-home-10467813/",
+          "license": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-dracaena-trifasciata.html",
+        "de": "pflanze-dracaena-trifasciata.html"
+      }
+    },
+    {
+      "id": "zamioculcas-zamiifolia",
+      "botanical": "Zamioculcas zamiifolia",
+      "names": {
+        "en": "ZZ plant",
+        "de": "Glücksfeder"
+      },
+      "synonyms": [],
+      "light": [
+        "low",
+        "indirect"
+      ],
+      "water": "dry",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "not-safe",
+        "dogs": "not-safe"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "ncsu-zz",
+              "plantTaxonAsListed": "Zamioculcas zamiifolia",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "ncsu-zz",
+              "plantTaxonAsListed": "Zamioculcas zamiifolia",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/zamioculcas-zamiifolia/photo-01.webp",
+          "alt": {
+            "en": "ZZ plant",
+            "de": "Glücksfeder"
+          },
+          "width": 801,
+          "height": 1200,
+          "credit": "Ksenia Chernaya",
+          "url": "https://www.pexels.com/photo/green-zamioculcas-on-white-pot-3952024/",
+          "license": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-zamioculcas-zamiifolia.html",
+        "de": "pflanze-zamioculcas-zamiifolia.html"
+      }
+    },
+    {
+      "id": "epipremnum-aureum",
+      "botanical": "Epipremnum aureum",
+      "names": {
+        "en": "Golden pothos",
+        "de": "Efeutute"
+      },
+      "synonyms": [
+        "Pothos aureus"
+      ],
+      "light": [
+        "low",
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "not-safe",
+        "dogs": "not-safe"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-golden-pothos",
+              "plantTaxonAsListed": "Epipremnum aureum",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-golden-pothos",
+              "plantTaxonAsListed": "Epipremnum aureum",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/epipremnum-aureum/photo-01.webp",
+          "alt": {
+            "en": "Golden pothos",
+            "de": "Efeutute"
+          },
+          "width": 800,
+          "height": 1200,
+          "credit": "Ja Kubislav",
+          "url": "https://www.pexels.com/photo/green-plant-beside-white-wall-14534662/",
+          "license": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-epipremnum-aureum.html",
+        "de": "pflanze-epipremnum-aureum.html"
+      }
+    },
+    {
+      "id": "crassula-ovata",
+      "botanical": "Crassula ovata",
+      "names": {
+        "en": "Jade plant",
+        "de": "Geldbaum"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect",
+        "sunny"
+      ],
+      "water": "dry",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "not-safe",
+        "dogs": "not-safe"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-jade-plant",
+              "plantTaxonAsListed": "Crassula argentea",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "taxonomySourceIds": [
+                "kew-crassula"
+              ],
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-jade-plant",
+              "plantTaxonAsListed": "Crassula argentea",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "taxonomySourceIds": [
+                "kew-crassula"
+              ],
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/crassula-ovata/photo-01.webp",
+          "alt": {
+            "en": "Jade plant",
+            "de": "Geldbaum"
+          },
+          "width": 1200,
+          "height": 800,
+          "credit": "Amelia Cui",
+          "url": "https://www.pexels.com/photo/a-close-up-shot-of-a-succulent-in-a-pot-8507297/",
+          "license": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-crassula-ovata.html",
+        "de": "pflanze-crassula-ovata.html"
+      }
+    },
+    {
+      "id": "dracaena-sanderiana",
+      "botanical": "Dracaena sanderiana",
+      "names": {
+        "en": "Lucky bamboo",
+        "de": "Glücksbambus"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "regular",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "not-safe",
+        "dogs": "not-safe"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "ncsu-lucky",
+              "plantTaxonAsListed": "Dracaena sanderiana",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "ncsu-lucky",
+              "plantTaxonAsListed": "Dracaena sanderiana",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/dracaena-sanderiana/photo-01.webp",
+          "alt": {
+            "en": "Lucky bamboo",
+            "de": "Glücksbambus"
+          },
+          "width": 900,
+          "height": 1200,
+          "credit": "Jean da Silva",
+          "url": "https://unsplash.com/photos/two-bamboo-stems-in-a-glass-vase-on-a-table-Dd9qjIpqtzg",
+          "license": {
+            "name": "Unsplash License",
+            "url": "https://unsplash.com/license"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-dracaena-sanderiana.html",
+        "de": "pflanze-dracaena-sanderiana.html"
+      }
+    },
+    {
+      "id": "chlorophytum-comosum",
+      "botanical": "Chlorophytum comosum",
+      "names": {
+        "en": "Spider plant",
+        "de": "Grünlilie"
+      },
+      "synonyms": [],
+      "light": [
+        "low",
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "unknown",
+        "dogs": "unknown"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/chlorophytum-comosum/photo-01.webp",
+          "alt": {
+            "en": "Spider plant with striped green leaves in a hanging macramé planter",
+            "de": "Grünlilie mit gestreiften grünen Blättern in einer hängenden Makramee-Pflanzenampel"
+          },
+          "width": 1162,
+          "height": 2048,
+          "credit": "Frank Grün",
+          "url": "https://www.pexels.com/photo/plant-hanging-inside-a-house-13633450/",
+          "license": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-chlorophytum-comosum.html",
+        "de": "pflanze-chlorophytum-comosum.html"
+      }
+    },
+    {
+      "id": "peperomia-obtusifolia",
+      "botanical": "Peperomia obtusifolia",
+      "names": {
+        "en": "Baby rubber plant",
+        "de": "Zwergpfeffer"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-baby-rubber-plant",
+              "plantTaxonAsListed": "Peperomia obtusifolia",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-baby-rubber-plant",
+              "plantTaxonAsListed": "Peperomia obtusifolia",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/peperomia-obtusifolia/photo-01.webp",
+          "alt": {
+            "en": "Baby rubber plant",
+            "de": "Zwergpfeffer"
+          },
+          "width": 675,
+          "height": 1200,
+          "credit": "Obsidian Soul",
+          "url": "https://commons.wikimedia.org/wiki/File:Peperomia_obtusifolia_1.jpg",
+          "license": {
+            "name": "CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-peperomia-obtusifolia.html",
+        "de": "pflanze-peperomia-obtusifolia.html"
+      }
+    },
+    {
+      "id": "beaucarnea-recurvata",
+      "botanical": "Beaucarnea recurvata",
+      "names": {
+        "en": "Ponytail palm",
+        "de": "Elefantenfuß"
+      },
+      "synonyms": [],
+      "light": [
+        "sunny",
+        "indirect"
+      ],
+      "water": "dry",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-pony-tail",
+              "plantTaxonAsListed": "Beaucarnea recurvata",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-pony-tail",
+              "plantTaxonAsListed": "Beaucarnea recurvata",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/beaucarnea-recurvata/photo-01.webp",
+          "alt": {
+            "en": "Ponytail palm",
+            "de": "Elefantenfuß"
+          },
+          "width": 930,
+          "height": 1200,
+          "credit": "Wcedmisten",
+          "url": "https://commons.wikimedia.org/wiki/File:Ponytail_Palm_Houseplant.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-beaucarnea-recurvata.html",
+        "de": "pflanze-beaucarnea-recurvata.html"
+      }
+    },
+    {
+      "id": "pilea-peperomioides",
+      "botanical": "Pilea peperomioides",
+      "names": {
+        "en": "Chinese money plant",
+        "de": "Ufopflanze"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "unknown",
+        "dogs": "unknown"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/pilea-peperomioides/photo-01.webp",
+          "alt": {
+            "en": "Chinese money plant",
+            "de": "Ufopflanze"
+          },
+          "width": 900,
+          "height": 1200,
+          "credit": "29bgang",
+          "url": "https://commons.wikimedia.org/wiki/File:Chinese_money_plant.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-pilea-peperomioides.html",
+        "de": "pflanze-pilea-peperomioides.html"
+      }
+    },
+    {
+      "id": "goeppertia-orbifolia",
+      "botanical": "Goeppertia orbifolia",
+      "names": {
+        "en": "Round-leaf calathea",
+        "de": "Korbmarante Orbifolia"
+      },
+      "synonyms": [
+        "Calathea orbifolia"
+      ],
+      "light": [
+        "indirect"
+      ],
+      "water": "regular",
+      "careLevel": "attentive",
+      "petSafety": {
+        "cats": "unknown",
+        "dogs": "unknown"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/goeppertia-orbifolia/photo-01.webp",
+          "alt": {
+            "en": "Round-leaf calathea",
+            "de": "Korbmarante Orbifolia"
+          },
+          "width": 900,
+          "height": 1200,
+          "credit": "Supsoph",
+          "url": "https://commons.wikimedia.org/wiki/File:Houseplant_Calathea_orbifolia.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-goeppertia-orbifolia.html",
+        "de": "pflanze-goeppertia-orbifolia.html"
+      }
+    },
+    {
+      "id": "dypsis-lutescens",
+      "botanical": "Chrysalidocarpus lutescens",
+      "names": {
+        "en": "Areca palm",
+        "de": "Goldfruchtpalme"
+      },
+      "synonyms": [
+        "Dypsis lutescens"
+      ],
+      "light": [
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-cane-palm",
+              "plantTaxonAsListed": "Dypsis lutescens / Chrysalidocarpus lutescens",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "taxonomySourceIds": [
+                "ncsu-areca"
+              ],
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-cane-palm",
+              "plantTaxonAsListed": "Dypsis lutescens / Chrysalidocarpus lutescens",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "taxonomySourceIds": [
+                "ncsu-areca"
+              ],
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/dypsis-lutescens/photo-01.webp",
+          "alt": {
+            "en": "Areca palm",
+            "de": "Goldfruchtpalme"
+          },
+          "width": 1200,
+          "height": 675,
+          "credit": "Mokkie",
+          "url": "https://commons.wikimedia.org/wiki/File:Areca_palm_1.jpg",
+          "license": {
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-dypsis-lutescens.html",
+        "de": "pflanze-dypsis-lutescens.html"
+      }
+    },
+    {
+      "id": "nephrolepis-exaltata",
+      "botanical": "Nephrolepis exaltata",
+      "names": {
+        "en": "Boston fern (sword fern)",
+        "de": "Schwertfarn"
+      },
+      "synonyms": [
+        "Nephrolepis exaltata"
+      ],
+      "light": [
+        "indirect"
+      ],
+      "water": "regular",
+      "careLevel": "attentive",
+      "petSafety": {
+        "cats": "unknown",
+        "dogs": "unknown"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/nephrolepis-exaltata/photo-01.webp",
+          "alt": {
+            "en": "Nephrolepis exaltata fern, representative species photo",
+            "de": "Nephrolepis exaltata, beispielhaftes Artfoto"
+          },
+          "width": 1200,
+          "height": 900,
+          "credit": "Taken by  Fanghong",
+          "url": "https://commons.wikimedia.org/wiki/File:NephrolepisExaltata.jpg",
+          "license": {
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-nephrolepis-exaltata.html",
+        "de": "pflanze-nephrolepis-exaltata.html"
+      }
+    },
+    {
+      "id": "hoya-carnosa",
+      "botanical": "Hoya carnosa",
+      "names": {
+        "en": "Wax plant",
+        "de": "Wachsblume"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "dry",
+      "careLevel": "easy",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-honey-plant",
+              "plantTaxonAsListed": "Hoya carnosa",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-honey-plant",
+              "plantTaxonAsListed": "Hoya carnosa",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/hoya-carnosa/photo-01.webp",
+          "alt": {
+            "en": "Wax plant",
+            "de": "Wachsblume"
+          },
+          "width": 800,
+          "height": 1200,
+          "credit": "Wo st 01",
+          "url": "https://commons.wikimedia.org/wiki/File:2012-06-06_Hoya_carnosa.jpg",
+          "license": {
+            "name": "CC BY-SA 3.0 de",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-hoya-carnosa.html",
+        "de": "pflanze-hoya-carnosa.html"
+      }
+    },
+    {
+      "id": "fittonia-albivenis",
+      "botanical": "Fittonia albivenis",
+      "names": {
+        "en": "Nerve plant",
+        "de": "Mosaikpflanze"
+      },
+      "synonyms": [
+        "Fittonia verschaffeltii"
+      ],
+      "light": [
+        "indirect"
+      ],
+      "water": "regular",
+      "careLevel": "attentive",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-nerve-plant",
+              "plantTaxonAsListed": "Fittonia verschaffeltii",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "taxonomySourceIds": [
+                "kew-fittonia"
+              ],
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-nerve-plant",
+              "plantTaxonAsListed": "Fittonia verschaffeltii",
+              "plantMatch": "synonym",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "taxonomySourceIds": [
+                "kew-fittonia"
+              ],
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/fittonia-albivenis/photo-01.webp",
+          "alt": {
+            "en": "Nerve plant",
+            "de": "Mosaikpflanze"
+          },
+          "width": 1200,
+          "height": 1090,
+          "credit": "Why can't i get a cow",
+          "url": "https://commons.wikimedia.org/wiki/File:Potted_Fittonia_albivenis.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-fittonia-albivenis.html",
+        "de": "pflanze-fittonia-albivenis.html"
+      }
+    },
+    {
+      "id": "pachira-aquatica",
+      "botanical": "Pachira aquatica",
+      "names": {
+        "en": "Money tree",
+        "de": "Glückskastanie"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-money-tree",
+              "plantTaxonAsListed": "Pachira aquatica",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-money-tree",
+              "plantTaxonAsListed": "Pachira aquatica",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/pachira-aquatica/photo-01.webp",
+          "alt": {
+            "en": "Money tree",
+            "de": "Glückskastanie"
+          },
+          "width": 1200,
+          "height": 799,
+          "credit": "Tbatb",
+          "url": "https://commons.wikimedia.org/wiki/File:A_potted_Pachira_aquatica.jpg",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-pachira-aquatica.html",
+        "de": "pflanze-pachira-aquatica.html"
+      }
+    },
+    {
+      "id": "schlumbergera-x-buckleyi",
+      "botanical": "Schlumbergera × buckleyi",
+      "names": {
+        "en": "Christmas cactus",
+        "de": "Weihnachtskaktus"
+      },
+      "synonyms": [
+        "Schlumbergera bridgesii"
+      ],
+      "light": [
+        "indirect"
+      ],
+      "water": "check",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "unknown",
+        "dogs": "unknown"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "unknown",
+          "evidenceStatus": "insufficient",
+          "reviewStatus": "draft",
+          "researchedOn": "2026-12-25",
+          "evidence": [],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/schlumbergera-x-buckleyi/photo-01.webp",
+          "alt": {
+            "en": "Christmas cactus",
+            "de": "Weihnachtskaktus"
+          },
+          "width": 1073,
+          "height": 908,
+          "credit": "tracy from north brookfield,Massachusetts, usa",
+          "url": "https://commons.wikimedia.org/wiki/File:Christmas_cactus.jpg",
+          "license": {
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-schlumbergera-x-buckleyi.html",
+        "de": "pflanze-schlumbergera-x-buckleyi.html"
+      }
+    },
+    {
+      "id": "pilea-involucrata",
+      "botanical": "Pilea involucrata",
+      "names": {
+        "en": "Friendship plant",
+        "de": "Kanonierblume"
+      },
+      "synonyms": [],
+      "light": [
+        "indirect"
+      ],
+      "water": "regular",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-friendship-plant",
+              "plantTaxonAsListed": "Pilea involucrata",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-friendship-plant",
+              "plantTaxonAsListed": "Pilea involucrata",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/pilea-involucrata/photo-01.webp",
+          "alt": {
+            "en": "Friendship plant",
+            "de": "Kanonierblume"
+          },
+          "width": 1200,
+          "height": 900,
+          "credit": "Tangopaso",
+          "url": "https://commons.wikimedia.org/wiki/File:Pilea_involucrata_D2306.jpg",
+          "license": {
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/File:Pilea_involucrata_D2306.jpg"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-pilea-involucrata.html",
+        "de": "pflanze-pilea-involucrata.html"
+      }
+    },
+    {
+      "id": "echeveria-elegans",
+      "botanical": "Echeveria elegans",
+      "names": {
+        "en": "Mexican snowball",
+        "de": "Echeverie"
+      },
+      "synonyms": [],
+      "light": [
+        "sunny"
+      ],
+      "water": "dry",
+      "careLevel": "regular",
+      "petSafety": {
+        "cats": "non-toxic",
+        "dogs": "non-toxic"
+      },
+      "reviewStatus": "verified",
+      "petAssessments": {
+        "cats": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-chickens-and-hens",
+              "plantTaxonAsListed": "Echeveria elegans",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Felis catus",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Felis catus"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        },
+        "dogs": {
+          "classification": "reported-non-toxic",
+          "evidenceStatus": "matched-listing",
+          "reviewStatus": "verified",
+          "reviewedBy": "AI-assisted source check for Kastanie (not veterinary review)",
+          "reviewedOn": "2026-12-25",
+          "researchedOn": "2026-12-25",
+          "evidence": [
+            {
+              "sourceId": "aspca-chickens-and-hens",
+              "plantTaxonAsListed": "Echeveria elegans",
+              "plantMatch": "exact",
+              "animalTaxonAsListed": "Canis lupus familiaris",
+              "animalMatch": "species",
+              "finding": "reported-non-toxic",
+              "animalTaxonMatched": "Canis lupus familiaris"
+            }
+          ],
+          "contextSourceIds": [
+            "aspca-general"
+          ],
+          "speciesAssessments": {}
+        }
+      },
+      "eligiblePetSelections": [
+        "cats",
+        "dogs"
+      ],
+      "images": [
+        {
+          "id": "photo-01",
+          "src": "img/plants/echeveria-elegans/photo-01.webp",
+          "alt": {
+            "en": "Mexican snowball",
+            "de": "Echeverie"
+          },
+          "width": 1024,
+          "height": 768,
+          "credit": "Sanja565658",
+          "url": "https://commons.wikimedia.org/wiki/File:Echeveria_elegans_01.JPG",
+          "license": {
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        }
+      ],
+      "pages": {
+        "en": "plant-echeveria-elegans.html",
+        "de": "pflanze-echeveria-elegans.html"
+      }
+    }
+  ],
+  "petCategories": {
+    "cats": {
+      "name": {
+        "en": "Cats",
+        "de": "Katzen"
+      },
+      "taxon": "Felis catus",
+      "scope": "species",
+      "species": {}
+    },
+    "dogs": {
+      "name": {
+        "en": "Dogs",
+        "de": "Hunde"
+      },
+      "taxon": "Canis lupus familiaris",
+      "scope": "species",
+      "species": {}
+    }
+  },
+  "petEvidenceSources": {
+    "aspca-baby-rubber-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/baby-rubber-plant",
+      "title": "Baby Rubber Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-cane-palm": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cane-palm",
+      "title": "Cane Palm",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-chickens-and-hens": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chickens-and-hens",
+      "title": "Chickens and Hens",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-friendship-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant",
+      "title": "Friendship Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-general": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
+      "title": "Toxic and Non-Toxic Plants",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-golden-pothos": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
+      "title": "Golden Pothos",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-honey-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honey-plant",
+      "title": "Honey Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-jade-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant",
+      "title": "Jade Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-money-tree": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree",
+      "title": "Money Tree",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-nerve-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nerve-plant",
+      "title": "Nerve Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-pony-tail": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail",
+      "title": "Pony Tail",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "aspca-snake-plant": {
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "title": "Snake Plant",
+      "publisher": "ASPCA Poison Control",
+      "type": "poison-control",
+      "accessedOn": "2026-12-25"
+    },
+    "kew-crassula": {
+      "url": "https://powo.science.kew.org/taxon/273350-1",
+      "title": "Crassula ovata",
+      "publisher": "Royal Botanic Gardens, Kew / POWO",
+      "type": "taxonomy",
+      "accessedOn": "2026-12-25"
+    },
+    "kew-fittonia": {
+      "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A48998-1",
+      "title": "Fittonia verschaffeltii",
+      "publisher": "Royal Botanic Gardens, Kew / POWO",
+      "type": "taxonomy",
+      "accessedOn": "2026-12-25"
+    },
+    "kew-sansevieria": {
+      "url": "https://powo.science.kew.org/taxon/540541-1",
+      "title": "Sansevieria trifasciata",
+      "publisher": "Royal Botanic Gardens, Kew / POWO",
+      "type": "taxonomy",
+      "accessedOn": "2026-12-25"
+    },
+    "ncsu-areca": {
+      "url": "https://plants.ces.ncsu.edu/plants/chrysalidocarpus-lutescens/",
+      "title": "Chrysalidocarpus lutescens",
+      "publisher": "NC State Extension",
+      "type": "taxonomy",
+      "accessedOn": "2026-12-25"
+    },
+    "ncsu-lucky": {
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/common-name/lucky-bamboo/",
+      "title": "Dracaena sanderiana",
+      "publisher": "NC State Extension",
+      "type": "university-extension",
+      "accessedOn": "2026-12-25"
+    },
+    "ncsu-zz": {
+      "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/",
+      "title": "Zamioculcas zamiifolia",
+      "publisher": "NC State Extension",
+      "type": "university-extension",
+      "accessedOn": "2026-12-25"
+    },
+    "npic-pets": {
+      "url": "https://npic.orst.edu/faq/pets.html",
+      "title": "How can I protect my pets when using pesticides?",
+      "publisher": "National Pesticide Information Center / Oregon State University",
+      "type": "public-safety",
+      "accessedOn": "2026-12-25"
+    }
+  },
+  "animalCarePrecautions": {},
+  "petSafetyPolicy": {
+    "publicationStatus": "reviewed-release",
+    "warning": {
+      "en": "The listings refer to the named plant, not soil, fertilizer, pesticides or other treatments. Chewing even a plant listed as non-toxic may cause digestive upset. If poisoning is suspected, contact a veterinarian promptly.",
+      "de": "Die Einstufungen gelten für die benannte Pflanze, nicht für Erde, Dünger, Pestizide oder andere Pflegemittel. Auch das Anknabbern als ungiftig geführter Pflanzen kann Verdauungsbeschwerden verursachen. Bei Vergiftungsverdacht umgehend eine Tierarztpraxis kontaktieren."
+    },
+    "sourceIds": [
+      "aspca-general",
+      "npic-pets"
+    ],
+    "positiveFilterRule": "Both plant identity and selected animal must match a checked source listing. Unknown and unverified are excluded. This is a source-listing check, not a veterinary safety guarantee.",
+    "multiAnimalRule": "All selected pets must qualify independently.",
+    "reviewLabels": {
+      "verified": {
+        "en": "Source checked",
+        "de": "Quelle geprüft"
+      },
+      "draft": {
+        "en": "Not established",
+        "de": "Nicht geklärt"
+      }
+    },
+    "classificationLabels": {
+      "reported-non-toxic": {
+        "en": "Listed as non-toxic",
+        "de": "Als ungiftig geführt"
+      },
+      "toxic": {
+        "en": "Toxicity concern",
+        "de": "Vergiftungsrisiko"
+      },
+      "unknown": {
+        "en": "Insufficient information",
+        "de": "Unzureichende Informationen"
+      },
+      "caution": {
+        "en": "Caution",
+        "de": "Vorsicht"
+      }
+    }
+  }
+}

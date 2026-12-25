@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.2",
+  "packageVersion": "1.2.0",
+  "preview": false,
+  "plants": [
+    {
+      "id": "dracaena-trifasciata",
+      "botanical": "Dracaena trifasciata",
+      "legacyIds": [
+        "snake-plant"
+      ]
+    },
+    {
+      "id": "zamioculcas-zamiifolia",
+      "botanical": "Zamioculcas zamiifolia",
+      "legacyIds": [
+        "zz-plant"
+      ]
+    },
+    {
+      "id": "epipremnum-aureum",
+      "botanical": "Epipremnum aureum",
+      "legacyIds": [
+        "pothos"
+      ]
+    },
+    {
+      "id": "crassula-ovata",
+      "botanical": "Crassula ovata",
+      "legacyIds": [
+        "jade-plant"
+      ]
+    },
+    {
+      "id": "dracaena-sanderiana",
+      "botanical": "Dracaena sanderiana",
+      "legacyIds": [
+        "lucky-bamboo"
+      ]
+    },
+    {
+      "id": "chlorophytum-comosum",
+      "botanical": "Chlorophytum comosum",
+      "legacyIds": []
+    },
+    {
+      "id": "peperomia-obtusifolia",
+      "botanical": "Peperomia obtusifolia",
+      "legacyIds": []
+    },
+    {
+      "id": "beaucarnea-recurvata",
+      "botanical": "Beaucarnea recurvata",
+      "legacyIds": []
+    },
+    {
+      "id": "pilea-peperomioides",
+      "botanical": "Pilea peperomioides",
+      "legacyIds": []
+    },
+    {
+      "id": "goeppertia-orbifolia",
+      "botanical": "Goeppertia orbifolia",
+      "legacyIds": []
+    },
+    {
+      "id": "dypsis-lutescens",
+      "botanical": "Chrysalidocarpus lutescens",
+      "legacyIds": []
+    },
+    {
+      "id": "nephrolepis-exaltata",
+      "botanical": "Nephrolepis exaltata",
+      "legacyIds": []
+    },
+    {
+      "id": "hoya-carnosa",
+      "botanical": "Hoya carnosa",
+      "legacyIds": []
+    },
+    {
+      "id": "fittonia-albivenis",
+      "botanical": "Fittonia albivenis",
+      "legacyIds": []
+    },
+    {
+      "id": "pachira-aquatica",
+      "botanical": "Pachira aquatica",
+      "legacyIds": []
+    },
+    {
+      "id": "schlumbergera-x-buckleyi",
+      "botanical": "Schlumbergera × buckleyi",
+      "legacyIds": []
+    },
+    {
+      "id": "pilea-involucrata",
+      "botanical": "Pilea involucrata",
+      "legacyIds": []
+    },
+    {
+      "id": "echeveria-elegans",
+      "botanical": "Echeveria elegans",
+      "legacyIds": []
+    }
+  ],
+  "plantsJsonSha256": "c9846e51e96ae9d17ed1f7749a428bf441b828c724339cd208b73412ce3882d0"
+}
